@@ -2,17 +2,35 @@
 
 🎓 Final-year Software Engineering student @ FPT University (GPA 8.3/10)
 
-🚀 Java Backend Developer, chuyên Spring Boot, REST API, System Design
+🚀 Java Backend Developer: Spring Boot, REST API, WebSocket, System Design
 
-🔍 Đang tìm cơ hội Java Backend Developer Intern/Fresher
+🔍 Open to Java Backend Intern / Fresher roles
 
-💬 Hỏi mình về: Spring Boot, Spring Security, JPA/Hibernate, System Architecture
+💬 Ask me about: Spring Boot, Spring Security, JPA/Hibernate, System Architecture
 
 ### 🌐 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinhhien88)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinhhien4562004@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hiennguyenvinh.88)
 
+
+### 🔥 Featured: CapNong, my graduation thesis
+**[CapNong](https://github.com/vinhhien88/capnong-produce-rescue)** is a web and mobile platform that rescues surplus farm produce through pre-order campaigns. Team project, Aug–Dec 2026. Source code: [SEP490-APRP](https://github.com/SEP490-APRP).
+
+What I worked on:
+- Multi-farm checkout with PayOS, vouchers and the order state machine
+- The shipper flow end to end: live GPS tracking over WebSocket, a 500 m geofence, cash-on-delivery holds and failed-delivery returns
+- AI meal plans and a role-aware chatbot with Gemini
+- Referral links and commission
+
+### 📦 Other projects
+| Project | What it is | Stack |
+|---|---|---|
+| [Imperfect Produce Market](https://github.com/vinhhien88/imperfect-produce-market-) | The first version, before CapNong | Spring Boot, React, React Native |
+| [ComputerShop Microservices](https://github.com/vinhhien88/microservices-ComputerShop) | A monolith I split into a gateway and 5 services | Spring Cloud Gateway, SQL Server, React |
+| [Blood Donation Support](https://github.com/vinhhien88/blood-donation-support) | Donation events, blood stock, nearby donors | Spring Boot, React, MySQL |
+| [Metro Platform](https://github.com/vinhhien88/metro-platform) | Train schedules and ticketing | Spring Boot, Thymeleaf, SQL Server |
+| [PetEye](https://github.com/vinhhien88/Flutter-PetEye) | Pet care mobile app for owners and shops | Flutter, Dart |
 
 ### 💻 Tech Stack
 
@@ -32,7 +50,9 @@
 **Front-end & Mobile**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Databases**
@@ -47,6 +67,7 @@
 ![OAuth2](https://img.shields.io/badge/OAuth2-3C873A?style=for-the-badge&logo=auth0&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 **AI & Automation**
 
@@ -57,15 +78,9 @@
 
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 🔥 Featured Project
-**[Imperfect Produce Market System](https://github.com/vinhhien88/imperfect-produce-market-)** — Fullstack E-commerce Platform
-- Thiết kế ERD (Conceptual → Logical → Physical), chuyển thành **35 Java entities**, xây **142 API endpoints** (139 REST + 3 WebSocket) qua 24 controllers theo kiến trúc Controller-Service-Repository
-- Backend chính trong nhóm 5 người: JWT auth, phân quyền theo role, quản lý user/order/shipper, tích hợp Goong Map tính phí ship theo khoảng cách và GPS tracking real-time
-- Xây dựng AI chatbot end-to-end bằng Gemini AI + kiến trúc RAG để gợi ý sản phẩm theo ngữ cảnh
-- Phát triển giao diện tracking shipper real-time và lớp API/auth cho app React Native đi kèm
 
 ### 📊 GitHub Stats
 ![Stats](https://github-readme-stats.shion.dev/api?username=vinhhien88&show_icons=true&theme=shadow_green&hide_border=false&count_private=false)
